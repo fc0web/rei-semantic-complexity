@@ -1,0 +1,5 @@
+The energy of a quantum field oscillation couples to the momentum of a massive particle through the dispersion relation E² = (pc)² + (mc²)². In the non-relativistic limit where the momentum p is small compared to mc, this reduces to the familiar kinetic energy E = p²/2m plus rest energy mc².
+
+The entropy of a quantum system in thermal equilibrium at temperature T is given by the von Neumann entropy S = -k_B Tr(ρ ln ρ), where ρ is the density matrix. For a pure state this entropy is zero; for a maximally mixed state in a d-dimensional Hilbert space it is k_B ln(d).
+
+A wave packet propagating in a potential field experiences force F = -∇V, and its group velocity equals the gradient of the dispersion relation with respect to momentum.

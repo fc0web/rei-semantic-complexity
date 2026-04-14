@@ -1,0 +1,15 @@
+REI-AIOS CONTEXT MINI DICTIONARY (~1.4 KB)
+
+Mathematics: theorem proof lemma corollary conjecture proposition equation function variable integer prime modular valuation ring field group manifold homology cohomology category functor morphism isomorphism injective surjective bijective sequence series limit derivative integral measure sigma-algebra borel lebesgue collatz syracuse trailing-ones descent valuation positive odd even
+
+Physics: energy momentum force mass velocity acceleration field quantum entropy wave particle electron photon dispersion relation hamiltonian eigenstate eigenvalue density-matrix von-neumann hilbert state superposition decoherence relativity lorentz invariant minkowski curvature tensor stress riemann ricci scalar quantum-field oscillation packet propagation potential
+
+Philosophy: being existence consciousness truth reality mind phenomenon essence void emptiness sunyata nagarjuna madhyamaka pratityasamutpada dependent-origination interbeing meaning signifier signified hermeneutic phenomenology framework metaframework reflective regress doctrine paradox negation self-reference recursive reification
+
+Computing: algorithm program function class compile runtime memory cache compression encoding decoding lossless lossy huffman arithmetic lz77 lz78 dictionary brotli zstd entropy-coder source-coding shannon kolmogorov bdm semantic seed kernel pipeline bridge module engine transformer
+
+Biology: cell protein genome evolution species enzyme metabolism organism mutation ecosystem cyclin kinase phase chaperone folding endoplasmic reticulum disulfide topology unfolded apoptosis predator prey trophic feedback chromosome dna rna replication transcription translation
+
+Rei-AIOS Theorems: peace-axiom seed-kernel d-fumt eight-valued logic flowing self both neither infinity zero true false zcsg snst opu mdnst pmit shannon-transcendence sunyata-recreator ricci-curvature ollivier perron-frobenius beta-shift dirichlet-series mahler-height reverse-mathematics rca0 wkl0 aca0 atomic-cores funnel isolated bypass mod96 mod32 mod64 mod128 trailing-ones syracuse-step bitlen tier2 axiom paper-25 paper-71
+
+Common Operators: forall exists implies iff equiv leq geq lt gt eq plus minus times divide mod sum prod int sqrt log exp sin cos tan delta nabla partial alpha beta gamma pi phi psi omega lambda mu sigma tau xi epsilon

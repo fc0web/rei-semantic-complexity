@@ -1,0 +1,5 @@
+A compression algorithm transforms an input byte stream into a shorter output byte stream while preserving the ability to recover the original bytes exactly. Classical Shannon-bounded methods such as Huffman coding, arithmetic coding, and LZ77/LZ78 approach the source entropy rate as their fundamental lower bound.
+
+The Rei-AIOS system implements a generative-compression pipeline that operates in a different regime: instead of preserving bytes, it extracts a compact semantic seed (category, keywords, symbols, structural hint) from which a downstream recreation function produces text that preserves meaning rather than byte-for-byte identity.
+
+The runtime complexity of seed extraction is linear in the input size, and the cache behavior is dominated by the keyword-frequency hash table. A program implementing this algorithm in TypeScript compiles to a few hundred lines and runs in memory bounded by the size of the category taxonomy.

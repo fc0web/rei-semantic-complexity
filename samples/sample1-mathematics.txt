@@ -1,0 +1,5 @@
+Theorem (Collatz Trailing-Ones Descent). Let n be a positive odd integer with n ≡ 1 (mod 4). Then the 2-adic valuation v₂(3n+1) ≥ 2. In particular, the Syracuse successor S(n) = (3n+1)/2^v₂(3n+1) strictly decreases: S(n) < n.
+
+Proof. Write n = 4q + 1 for some q ≥ 0. Then 3n + 1 = 12q + 4 = 4(3q + 1). Hence v₂(3n+1) ≥ 2 and S(n) ≤ (3n+1)/4 = 3q + 1 ≤ (3n+1)/4 < n for n ≥ 5. The base cases n = 1 terminates directly. Q.E.D.
+
+Corollary. The density of odd integers n with v₂(3n+1) ≥ 2 is exactly 1/2, since exactly half of odd residues modulo 4 satisfy n ≡ 1 (mod 4). This is the foundation of the v₂ Perfect Dichotomy (STEP 721).
